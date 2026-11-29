@@ -9,7 +9,7 @@ function Bootstrap.Start(ReefFish, info)
     local window = ReefFish:CreateWindow({
         Title = "HUMUHUMU HUB",
         Theme = "Aero",
-        BorderThickness = 5
+        BorderThickness = 3
     })
 
     local context = {
