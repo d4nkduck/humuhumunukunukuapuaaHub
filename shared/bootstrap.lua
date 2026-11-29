@@ -8,7 +8,7 @@ function Bootstrap.Start(ReefFish, info)
 
     local window = ReefFish:CreateWindow({
         Title = "HUMUHUMU HUB",
-        Theme = "MatrixInverse",
+        Theme = "Aero",
         BorderThickness = 5
     })
 
